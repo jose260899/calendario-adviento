@@ -277,6 +277,23 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   {content.subtitle || 'Para mi persona favorita'}
                 </p>
               </div>
+
+              {content.imageUrl && (
+                <div className="bg-white p-2 pb-3 rounded-xl shadow-sm border border-coquette-200/70 transform rotate-[-0.5deg]">
+                  <div className="aspect-[4/5] w-full overflow-hidden rounded-lg bg-pink-50">
+                    <img
+                      src={content.imageUrl}
+                      alt={content.imageCaption || title}
+                      className={`w-full h-full object-cover ${content.imagePosition || 'object-center'}`}
+                    />
+                  </div>
+                  {content.imageCaption && (
+                    <p className="font-cursive text-base text-coquette-800 text-center mt-2 leading-tight">
+                      {content.imageCaption}
+                    </p>
+                  )}
+                </div>
+              )}
               
               {content.text && (
                 <div className="text-xs text-neutral-700 leading-relaxed whitespace-pre-line space-y-2">

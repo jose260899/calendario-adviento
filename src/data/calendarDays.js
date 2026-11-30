@@ -11,14 +11,17 @@ export const CALENDAR_DAYS = [
   {
     day: 1,
     type: 'letter',
-    title: '¡Bienvenida a Diciembre, mi amor! 🎀✨',
-    badge: 'Comienza la magia',
+    title: '¡Bienvenida a Diciembre, mi malvadita! 🎀✨',
+    badge: 'Comienza el chow ',
     icon: 'Sparkles',
     themeColor: 'from-pink-100 to-rose-100',
     content: {
-      subtitle: 'Nuestra temporada favorita empieza hoy',
-      text: 'Este calendario lo he creado pensando en nosotros: en lo mucho que me gusta verte sonreír, en nuestras rutinas, en compartir kilómetros y barras de gimnasio, y en verte siempre tan bonita incluso cuando acabamos reventados.\n\nCada día de aquí al 24 de diciembre tendrás una sorpresa: a veces un detalle, a veces un vale para mí, a veces una foto o una misión. ¡Prepárate para el mes más coquette y fuerte del año!',
-      quote: '"Fuerte para la vida, coquette para el corazón." 🩰💕'
+      subtitle: 'Tu temporada favorita empieza hoy',
+      imageUrl: './fotos/dia-1.jpg',
+      imageCaption: '¡Empieza el chow! 🎀✨',
+      imagePosition: 'object-[55%_65%]',
+      text: 'Este calendario lo he creado pensando en nosotros: en lo mucho que me gusta verte sonreír, en nuestras rutinas, en compartir kilómetros y momentos con el petito, y en verte siempre tan bonita incluso cuando somos mala llets.\n\nCada día de aquí al 24 de diciembre tendrás una sorpresa: a veces un detalle, a veces un vale, a veces una foto o una misión. ¡Prepárate para el mes más molón del año!',
+      quote: 'Mi camba HYROX🩰💕'
     }
   },
   {
