@@ -27,14 +27,14 @@ export const CALENDAR_DAYS = [
   {
     day: 2,
     type: 'coupon',
-    title: 'Vale por: Masaje de Descarga Post-Entreno 💆‍♀️',
+    title: 'Vale por: Masaje/Cosquillitas',
     badge: 'Vale Canjeable #1',
     icon: 'HeartHandshake',
     themeColor: 'from-rose-50 to-pink-100',
     content: {
-      subtitle: 'Válido para gemelos, espalda o trapecios',
-      description: 'Canjeable hoy o el día de la semana que más cargada estés. Incluye aceitito, música relajante y cero quejas del masajista (o sea, yo).',
-      terms: '• Duración: 20 minutos de puro relax\n• Nivel de presión: el que tú me ordenes\n• Sin fecha de caducidad',
+      subtitle: 'Válido para espalda, cuello, pies o donde tú quieras',
+      description: 'Canjeable hoy o el día de la semana que más cargada estés. Incluye besitos y cero quejas del masajista (o sea, yo).',
+      terms: '• Duración: 5 minutos de puro relax\n• Nivel de presión: el que tú me ordenes\n• Sin fecha de caducidad',
       buttonText: 'Canjear Masaje Ahora 🎀'
     }
   },
