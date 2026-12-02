@@ -22,6 +22,14 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
 
   const { type, content, title, day, badge } = dayData;
 
+  const getYouTubeId = (url) => {
+    if (!url) return null;
+    const match = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+    return match ? match[1] : null;
+  };
+
+  const youtubeId = getYouTubeId(content?.youtubeUrl);
+
   const toggleChecklist = (idx) => {
     setCompletedSteps(prev => ({
       ...prev,
@@ -276,15 +284,40 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   )}
                 </div>
 
-                <div className="pt-1.5 flex flex-wrap items-center justify-center gap-2">
+                {content.audioUrl && (
+                  <div className="pt-1">
+                    <audio
+                      controls
+                      autoPlay
+                      src={content.audioUrl}
+                      className="w-full h-10 rounded-full"
+                    />
+                  </div>
+                )}
+
+                {youtubeId && !content.audioUrl && (
+                  <div className="pt-1">
+                    <div className="w-full aspect-video rounded-xl overflow-hidden shadow-sm border border-coquette-200 bg-black">
+                      <iframe
+                        src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0`}
+                        title={content.songTitle || 'Canción'}
+                        className="w-full h-full"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      />
+                    </div>
+                  </div>
+                )}
+
+                <div className="pt-1 flex flex-wrap items-center justify-center gap-2">
                   {content.youtubeUrl && (
                     <a
                       href={content.youtubeUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#FF0000] text-white text-xs font-bold rounded-full shadow hover:bg-[#cc0000] transition-colors"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white/80 text-coquette-700 border border-coquette-200 text-[11px] font-semibold rounded-full hover:bg-coquette-100 transition-colors"
                     >
-                      <span>Escuchar en YouTube</span>
+                      <span>Abrir en YouTube</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   )}
