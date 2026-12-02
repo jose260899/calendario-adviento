@@ -1,12 +1,16 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { 
   X, Heart, Sparkles, Check, CheckCircle2, Circle, 
-  ExternalLink, Gift, Clock, Flame, Dumbbell 
+  ExternalLink, Gift, Clock, Flame, Dumbbell, Play, Pause, Volume2
 } from 'lucide-react';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
+  const audioRef = useRef(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
 
   useEffect(() => {
     // Launch celebratory confetti when modal opens
@@ -17,6 +21,52 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
       colors: ['#ff85a1', '#ffd1dc', '#f75c82', '#fff0f5', '#d4af37']
     });
   }, [dayData.day]);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    setIsPlaying(false);
+    setCurrentTime(0);
+    setDuration(0);
+
+    const playPromise = audio.play();
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => setIsPlaying(true))
+        .catch(() => setIsPlaying(false));
+    }
+
+    return () => {
+      audio.pause();
+    };
+  }, [dayData.day, dayData.content?.audioUrl]);
+
+  const togglePlay = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (isPlaying) {
+      audio.pause();
+      setIsPlaying(false);
+    } else {
+      audio.play().then(() => setIsPlaying(true)).catch(() => {});
+    }
+  };
+
+  const handleSeek = (e) => {
+    const audio = audioRef.current;
+    if (!audio || !duration) return;
+    const newTime = Number(e.target.value);
+    audio.currentTime = newTime;
+    setCurrentTime(newTime);
+  };
+
+  const formatTime = (sec) => {
+    if (!sec || isNaN(sec)) return '0:00';
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return `${m}:${s < 10 ? '0' : ''}${s}`;
+  };
 
   if (!dayData) return null;
 
@@ -285,13 +335,50 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                 </div>
 
                 {content.audioUrl && (
-                  <div className="pt-1">
+                  <div className="pt-2">
                     <audio
-                      controls
-                      autoPlay
+                      ref={audioRef}
                       src={content.audioUrl}
-                      className="w-full h-10 rounded-full"
+                      onTimeUpdate={(e) => setCurrentTime(e.target.currentTime)}
+                      onLoadedMetadata={(e) => setDuration(e.target.duration)}
+                      onEnded={() => setIsPlaying(false)}
+                      preload="auto"
                     />
+                    <div className="bg-white/90 border border-coquette-200 rounded-2xl p-3 shadow-sm flex items-center gap-3">
+                      <button
+                        type="button"
+                        onClick={togglePlay}
+                        className="w-10 h-10 shrink-0 rounded-full bg-gradient-to-br from-coquette-400 to-coquette-500 text-white flex items-center justify-center shadow-md hover:from-coquette-500 hover:to-coquette-600 active:scale-95 transition-all"
+                        aria-label={isPlaying ? 'Pausar canción' : 'Reproducir canción'}
+                      >
+                        {isPlaying ? (
+                          <Pause className="w-4 h-4 fill-white" />
+                        ) : (
+                          <Play className="w-4 h-4 fill-white ml-0.5" />
+                        )}
+                      </button>
+
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center justify-between text-[10px] font-mono text-coquette-600 mb-1">
+                          <span className="inline-flex items-center gap-1 font-sans font-semibold text-coquette-700">
+                            <Volume2 className="w-3 h-3 text-coquette-500" />
+                            {isPlaying ? 'Sonando...' : 'Pulsa Play'}
+                          </span>
+                          <span>
+                            {formatTime(currentTime)} / {formatTime(duration)}
+                          </span>
+                        </div>
+                        <input
+                          type="range"
+                          min={0}
+                          max={duration || 0}
+                          step={0.1}
+                          value={currentTime}
+                          onChange={handleSeek}
+                          className="w-full h-1.5 bg-coquette-100 rounded-full appearance-none cursor-pointer accent-coquette-500"
+                        />
+                      </div>
+                    </div>
                   </div>
                 )}
 
@@ -309,30 +396,32 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 )}
 
-                <div className="pt-1 flex flex-wrap items-center justify-center gap-2">
-                  {content.youtubeUrl && (
-                    <a
-                      href={content.youtubeUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white/80 text-coquette-700 border border-coquette-200 text-[11px] font-semibold rounded-full hover:bg-coquette-100 transition-colors"
-                    >
-                      <span>Abrir en YouTube</span>
-                      <ExternalLink className="w-3 h-3" />
-                    </a>
-                  )}
-                  {content.spotifyUrl && (
-                    <a
-                      href={content.spotifyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#1DB954] text-white text-xs font-bold rounded-full shadow hover:bg-[#1aa34a] transition-colors"
-                    >
-                      <span>Abrir en Spotify</span>
-                      <ExternalLink className="w-3 h-3" />
-                    </a>
-                  )}
-                </div>
+                {(content.youtubeUrl || content.spotifyUrl) && (
+                  <div className="pt-1 flex flex-wrap items-center justify-center gap-2">
+                    {content.youtubeUrl && (
+                      <a
+                        href={content.youtubeUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white/80 text-coquette-700 border border-coquette-200 text-[11px] font-semibold rounded-full hover:bg-coquette-100 transition-colors"
+                      >
+                        <span>Abrir en YouTube</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                    {content.spotifyUrl && (
+                      <a
+                        href={content.spotifyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-4 py-2 bg-[#1DB954] text-white text-xs font-bold rounded-full shadow hover:bg-[#1aa34a] transition-colors"
+                      >
+                        <span>Abrir en Spotify</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </div>
           )}

@@ -53,7 +53,7 @@ export const CALENDAR_DAYS = [
       artist: 'Melendi',
       songTitle: 'Curiosa la cara de tu padre',
       dedication: 'Esta canción y este malvadito siempre me van a los inicios. ¡Qué bien empezó nuestra historia con el mejor compañero que tenemos!',
-      youtubeUrl: 'https://www.youtube.com/watch?v=lSWhqGsGr_Y&list=RDlSWhqGsGr_Y&start_radio=1'
+      audioUrl: './audio/videoplayback.m4a'
     }
   },
   {
