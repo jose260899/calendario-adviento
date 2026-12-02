@@ -222,29 +222,84 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
 
           {/* TYPE: MUSIC */}
           {type === 'music' && (
-            <div className="bg-gradient-to-br from-pink-50 to-purple-50 border border-coquette-200 rounded-2xl p-4 text-center space-y-3">
-              <div className="w-12 h-12 mx-auto rounded-full bg-coquette-500 text-white flex items-center justify-center shadow-md animate-pulse-subtle">
-                <Sparkles className="w-6 h-6" />
-              </div>
-              <div>
-                <h4 className="font-serif font-bold text-neutral-900 text-sm">
-                  {content.songTitle}
-                </h4>
-                <p className="text-xs text-neutral-600 mt-1 italic">
-                  "{content.dedication}"
-                </p>
-              </div>
+            <div className="space-y-3">
+              {content.imageUrl && (
+                <div className="bg-white p-2.5 pb-4 rounded-xl shadow-md border border-neutral-200 w-full transform rotate-[-1deg] transition-transform hover:rotate-0">
+                  <div className={`${content.imageAspect || 'aspect-square'} w-full overflow-hidden rounded-lg bg-pink-100 relative`}>
+                    <img
+                      src={content.imageUrl}
+                      alt={content.imageCaption || content.songTitle}
+                      className={`w-full h-full object-cover ${content.imagePosition || 'object-center'}`}
+                    />
+                    {content.imageTag && (
+                      <div className="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-coquette-700 px-2 py-0.5 rounded-full shadow-xs">
+                        {content.imageTag}
+                      </div>
+                    )}
+                  </div>
+                  {(content.imageCaption || content.polaroidDate) && (
+                    <div className="mt-2.5 text-center">
+                      {content.imageCaption && (
+                        <p className="font-cursive text-xl text-coquette-800 leading-tight">
+                          {content.imageCaption}
+                        </p>
+                      )}
+                      {content.polaroidDate && (
+                        <p className="text-[10px] text-neutral-400 mt-0.5 font-mono uppercase">
+                          {content.polaroidDate}
+                        </p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
 
-              <div className="pt-2">
-                <a
-                  href={content.spotifyUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-[#1DB954] text-white text-xs font-bold rounded-full shadow hover:bg-[#1aa34a] transition-colors"
-                >
-                  <span>Abrir en Spotify</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
+              <div className="bg-gradient-to-br from-pink-50 to-purple-50 border border-coquette-200 rounded-2xl p-4 text-center space-y-2.5">
+                {!content.imageUrl && (
+                  <div className="w-12 h-12 mx-auto rounded-full bg-coquette-500 text-white flex items-center justify-center shadow-md animate-pulse-subtle">
+                    <Sparkles className="w-6 h-6" />
+                  </div>
+                )}
+                <div>
+                  {content.artist && (
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-coquette-500 mb-0.5">
+                      🎵 {content.artist}
+                    </p>
+                  )}
+                  <h4 className="font-serif font-bold text-neutral-900 text-sm">
+                    {content.songTitle}
+                  </h4>
+                  {content.dedication && (
+                    <p className="text-xs text-neutral-600 mt-1.5 italic leading-relaxed">
+                      "{content.dedication}"
+                    </p>
+                  )}
+                </div>
+
+                <div className="pt-1.5 flex flex-wrap items-center justify-center gap-2">
+                  {content.youtubeUrl && (
+                    <a
+                      href={content.youtubeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#FF0000] text-white text-xs font-bold rounded-full shadow hover:bg-[#cc0000] transition-colors"
+                    >
+                      <span>Escuchar en YouTube</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                  {content.spotifyUrl && (
+                    <a
+                      href={content.spotifyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#1DB954] text-white text-xs font-bold rounded-full shadow hover:bg-[#1aa34a] transition-colors"
+                    >
+                      <span>Abrir en Spotify</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           )}

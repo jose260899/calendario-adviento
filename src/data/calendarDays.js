@@ -40,16 +40,20 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 3,
-    type: 'photo',
-    title: 'La sonrisa más bonita del mundo 🏔️💖',
-    badge: 'Mi Chica Favorita',
-    icon: 'Camera',
-    themeColor: 'from-pink-50 to-pink-100',
+    type: 'music',
+    title: 'Nuestras Primeras Citas 🐾🎶',
+    badge: 'Recuerdo & Música',
+    icon: 'Music',
+    themeColor: 'from-pink-50 to-purple-100',
     content: {
-      imageUrl: './fotos/chica-montana.jpg',
-      caption: 'Mírale la carita a mi deportista favorita.',
-      note: 'Me encanta esta foto tuya. Tienes una luz increíble y esa sonrisa me alegra cualquier día, por muy duro que sea el entreno o la semana. ¡Eres la más preciosa!',
-      polaroidDate: 'Nuestros Recuerdos'
+      imageUrl: './fotos/foto_dia_3.png',
+      imageTag: '🐾 El testigo de todo',
+      imageCaption: 'Donde empezó todo...',
+      polaroidDate: 'Nuestras Primeras Citas',
+      artist: 'Melendi',
+      songTitle: 'Curiosa la cara de tu padre',
+      dedication: 'Esta canción y este malvadito siempre me van a los inicios. ¡Qué bien empezó nuestra historia con el mejor compañero que tenemos!',
+      youtubeUrl: 'https://www.youtube.com/watch?v=lSWhqGsGr_Y&list=RDlSWhqGsGr_Y&start_radio=1'
     }
   },
   {
