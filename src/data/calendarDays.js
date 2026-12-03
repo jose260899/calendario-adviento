@@ -58,21 +58,29 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 4,
-    type: 'mission',
-    title: 'Misión Pareja Fit: El Reto de la Plancha ⏱️',
-    badge: 'Reto del Día',
-    icon: 'Flame',
-    themeColor: 'from-amber-50 to-pink-100',
+    type: 'coupon',
+    title: 'Vale por: Sesión de Peli en Pareja 🎬🍿',
+    badge: 'Vale Canjeable #2',
+    icon: 'Tv',
+    themeColor: 'from-rose-50 to-pink-100',
     content: {
-      difficulty: 'Nivel Coquette & Fuerte',
-      objective: 'Aguantar 45 segundos de plank abdominal mirándonos a los ojos fijamente.',
-      penalty: 'El primero que sonría o se caiga tiene que darle 5 besitos al otro.',
-      bonus: 'Si ambos aguantamos el tiempo completo, nos ganamos un snack dulce post-cena.',
-      checklist: [
-        'Colocar la esterilla en el salón',
-        'Mirarse a los ojos sin reírse (¡dificultad 100/100!)',
-        'Celebrar con un abrazo apretado'
-      ]
+      subtitle: 'Tú eliges el plan de cine de hoy',
+      description: 'Mantita, sofá, algo rico para picar y la peli que tú mandes. ¿Nos vamos al suspense o a un clásico con el que nunca se falla?',
+      optionsTitle: 'Elige la peli que quieres ver 🎬',
+      options: [
+        {
+          label: 'La Asistenta',
+          emoji: '🕯️',
+          subtitle: 'Suspense y enganche'
+        },
+        {
+          label: 'Toy Story',
+          emoji: '🤠',
+          subtitle: 'Clásico top garantizado'
+        }
+      ],
+      terms: '• Incluye sofá, mantita y cero quejas con tu elección\n• Prohibido dormirse antes de la mitad de la peli\n• Válido para hoy o cuando te apetezca',
+      buttonText: 'Canjear Sesión de Peli 🎬'
     }
   },
   {

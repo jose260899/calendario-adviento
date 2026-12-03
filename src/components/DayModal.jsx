@@ -7,6 +7,13 @@ import {
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
+  const [selectedOption, setSelectedOption] = useState(() => {
+    try {
+      return localStorage.getItem(`adviento_coquette_choice_${dayData.day}`) || null;
+    } catch {
+      return null;
+    }
+  });
   const audioRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -66,6 +73,22 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
     const m = Math.floor(sec / 60);
     const s = Math.floor(sec % 60);
     return `${m}:${s < 10 ? '0' : ''}${s}`;
+  };
+
+  useEffect(() => {
+    try {
+      setSelectedOption(localStorage.getItem(`adviento_coquette_choice_${dayData.day}`) || null);
+    } catch {
+      setSelectedOption(null);
+    }
+  }, [dayData.day]);
+
+  const handleSelectOption = (label) => {
+    if (isRedeemed) return;
+    setSelectedOption(label);
+    try {
+      localStorage.setItem(`adviento_coquette_choice_${dayData.day}`, label);
+    } catch {}
   };
 
   if (!dayData) return null;
@@ -165,6 +188,42 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                 </p>
               </div>
 
+              {content.options && content.options.length > 0 && (
+                <div className="my-3">
+                  <p className="text-[11px] font-bold text-coquette-800 text-center mb-2 uppercase tracking-wide">
+                    {content.optionsTitle || 'Elige tu opción:'}
+                  </p>
+                  <div className="grid grid-cols-2 gap-2">
+                    {content.options.map((opt) => {
+                      const isSelected = selectedOption === opt.label;
+                      return (
+                        <button
+                          key={opt.label}
+                          type="button"
+                          onClick={() => handleSelectOption(opt.label)}
+                          disabled={isRedeemed}
+                          className={`p-2.5 rounded-xl border-2 text-center transition-all flex flex-col items-center gap-1 ${
+                            isSelected
+                              ? 'border-coquette-500 bg-coquette-100/80 shadow-sm scale-[1.02]'
+                              : 'border-coquette-200 bg-white/90 hover:border-coquette-300'
+                          } ${isRedeemed && !isSelected ? 'opacity-50' : ''}`}
+                        >
+                          <span className="text-xl leading-none">{opt.emoji}</span>
+                          <span className="text-xs font-bold text-coquette-900 leading-tight">
+                            {opt.label}
+                          </span>
+                          {opt.subtitle && (
+                            <span className="text-[10px] text-neutral-500 leading-tight">
+                              {opt.subtitle}
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
               <div className="my-3 pt-3 border-t border-dashed border-coquette-200 text-[11px] text-neutral-500 whitespace-pre-line leading-relaxed bg-white/80 p-2.5 rounded-xl">
                 {content.terms}
               </div>
@@ -173,11 +232,16 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
               <div className="mt-4 text-center">
                 {isRedeemed ? (
                   <div className="inline-flex items-center gap-1.5 px-4 py-2 bg-coquette-600 text-white rounded-full text-xs font-bold shadow-md transform rotate-[-2deg]">
-                    <CheckCircle2 className="w-4 h-4" />
-                    <span>¡CANJEADO CON ÉXITO! 💖</span>
+                    <CheckCircle2 className="w-4 h-4 shrink-0" />
+                    <span>
+                      {selectedOption
+                        ? `¡CANJEADO: ${selectedOption.toUpperCase()}! 💖`
+                        : '¡CANJEADO CON ÉXITO! 💖'}
+                    </span>
                   </div>
                 ) : (
                   <button
+                    disabled={content.options?.length > 0 && !selectedOption}
                     onClick={() => {
                       onRedeemCoupon(day);
                       confetti({
@@ -186,9 +250,19 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                         origin: { y: 0.7 }
                       });
                     }}
-                    className="w-full py-2.5 px-4 bg-gradient-to-r from-coquette-400 to-coquette-500 text-white font-semibold text-xs rounded-xl shadow-coquette hover:from-coquette-500 hover:to-coquette-600 active:scale-95 transition-all flex items-center justify-center gap-2"
+                    className={`w-full py-2.5 px-4 font-semibold text-xs rounded-xl transition-all flex items-center justify-center gap-2 ${
+                      content.options?.length > 0 && !selectedOption
+                        ? 'bg-coquette-200 text-coquette-500 cursor-not-allowed'
+                        : 'bg-gradient-to-r from-coquette-400 to-coquette-500 text-white shadow-coquette hover:from-coquette-500 hover:to-coquette-600 active:scale-95'
+                    }`}
                   >
-                    <span>{content.buttonText || 'Canjear Cupón 🎀'}</span>
+                    <span>
+                      {content.options?.length > 0
+                        ? selectedOption
+                          ? `Canjear: ${selectedOption} 🎬`
+                          : 'Elige una peli arriba 👆'
+                        : content.buttonText || 'Canjear Cupón 🎀'}
+                    </span>
                   </button>
                 )}
               </div>
