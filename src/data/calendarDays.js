@@ -85,17 +85,20 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 5,
-    type: 'music',
-    title: 'Nuestra Canción de PR / Tirada Larga 🎧',
-    badge: 'Ritmo & Flow',
-    icon: 'Music',
-    themeColor: 'from-purple-50 to-pink-100',
+    type: 'mission',
+    title: 'Misión: ¡Por fin entrenamos juntos! 🏃‍♀️🚲',
+    badge: 'Reencuentro Fit',
+    icon: 'Flame',
+    themeColor: 'from-pink-50 to-rose-100',
     content: {
-      songTitle: 'Para cuando las piernas pesan pero el corazón empuja',
-      recommendation: 'Póntela hoy cuando vayas a correr o en el último set de sentadillas.',
-      dedication: 'Cada vez que suena esta canción me acuerdo de tu determinación y de cómo nunca te rindes. Eres imparable.',
-      spotifyQuery: 'energy workout pop',
-      spotifyUrl: 'https://open.spotify.com'
+      difficulty: 'Team HYROX de vuelta 💕',
+      objective: 'Hace como 2 meses que no entrenamos juntos desde que no voy al box, ¡y hoy toca romper la racha! A ti te toca salir a correr y yo te acompaño sí o sí: corriendo a tu lado o escoltándote en bici (según cómo se porte mi garganta hoy).',
+      checklist: [
+        'Ponerse las zapatillas y salir a por tu entreno de running 🏃‍♀️',
+        'Jose de liebre corriendo o de coche escoba en bici 🚲',
+        'Animarte en cada kilómetro',
+        'Celebrar con un desayuno rico y saludable después del entreno 🥞'
+      ]
     }
   },
   {
