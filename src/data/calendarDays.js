@@ -104,15 +104,15 @@ export const CALENDAR_DAYS = [
   {
     day: 6,
     type: 'coupon',
-    title: 'Vale por: Tú eliges el entreno de hoy 📋',
-    badge: 'Vale Canjeable #2',
-    icon: 'Trophy',
-    themeColor: 'from-pink-50 to-rose-100',
+    title: 'Vale por: Mañana de Rocódromo & Cámara Oficial 🧗‍♀️📸',
+    badge: 'Modo RECHULONA',
+    icon: 'Camera',
+    themeColor: 'from-amber-50 to-pink-100',
     content: {
-      subtitle: 'Poder absoluto para la jefa',
-      description: 'Hoy tú mandas. Tú decides los ejercicios, los ritmos de carrera o los descansos. Yo solo digo "sí, mi amor" y hago lo que me pidas.',
-      terms: '• Válido tanto para sesión de gimnasio como para rodaje\n• Yo llevo el agua y te animo en cada serie',
-      buttonText: 'Hacer que Jose obedezca 👑'
+      subtitle: 'A por todas las naranjas (y a petar Insta)',
+      description: 'Mañana entera en el rocódromo contigo mientras me pongo en modo cámara oficial para grabar TODAS las naranjas que te hagas y que puedas subirlas a tu Insta y ser bien RECHULONA.',
+      terms: '• Incluye cámara oficial sin quejas y en el mejor ángulo\n• Repetición de tomas garantizada hasta que salga perfecta\n• Ánimos desde abajo y mucho magnesio 🧡✨',
+      buttonText: 'Activar Modo RECHULONA 🧗‍♀️🧡'
     }
   },
   {
