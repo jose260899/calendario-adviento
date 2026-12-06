@@ -117,23 +117,46 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 7,
-    type: 'recipe',
-    title: 'Receta: Smoothie "Princess PR" de Fresa 🍓🥛',
-    badge: 'Cocina Fit Coquette',
-    icon: 'Coffee',
-    themeColor: 'from-pink-100 to-red-50',
+    type: 'wheel',
+    title: 'La Ruleta Coquette de la Suerte 🎡🎀',
+    badge: 'Ruleta Sorpresa',
+    icon: 'Sparkles',
+    themeColor: 'from-pink-100 to-rose-100',
     content: {
-      subtitle: 'Rosa, delicioso y con 28g de proteína',
-      prepTime: '3 minutos (preparado por mí)',
-      ingredients: [
-        '1 taza de fresas congeladas (color rosa perfecto)',
-        '1 scoop de proteína de vainilla o fresa',
-        '200ml de leche de almendras o avena',
-        '1 cucharadita de semillas de chía o lino',
-        'Topping: un toque de chocolate negro rallado'
-      ],
-      instructions: 'Bátelo todo bien frío. Te prometo hacértelo cuando me lo pidas como merienda después de reventar el entreno.',
-      coquetteTouch: 'Se sirve con pajita mona y mucho amor. 🎀'
+      subtitle: '¡Solo tienes 1 giro! Toca el botón y deja que la suerte decida tu premio de hoy ✨',
+      buttonText: '¡Girar la Ruleta! 🎡🎀',
+      prizes: [
+        {
+          emoji: '🧦',
+          shortLabel: 'Calcetines',
+          label: 'Calcetines chulos de correr',
+          description: 'Un par de calcetines molones para tus entrenos elegidos por ti. ¡A presumir de zapas!'
+        },
+        {
+          emoji: '🥞',
+          shortLabel: 'Merienda',
+          label: 'Merienda rica (crep + zumo)',
+          description: 'Un crep bien rico con su zumo natural donde tú quieras. ¡Invito yo!'
+        },
+        {
+          emoji: '💆‍♀️',
+          shortLabel: 'Masajito',
+          label: 'Masajito de 5 minutos',
+          description: '5 minutos de masaje donde tú mandes (espalda, hombros o antebrazos post-rocódromo) sin una sola queja.'
+        },
+        {
+          emoji: '🍫',
+          shortLabel: 'Antojo',
+          label: 'Antojo dulce',
+          description: 'El dulce, chocolate, chuches o helado que más se te antoje. ¡Pide por esa boquita!'
+        },
+        {
+          emoji: '🎀',
+          shortLabel: 'Coquette',
+          label: 'Capricho coquette',
+          description: 'Una pinza mona, esponja de maquillaje o el detallito coquette que te apetezca.'
+        }
+      ]
     }
   },
   {

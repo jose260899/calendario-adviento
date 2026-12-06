@@ -4,6 +4,7 @@ import {
   X, Heart, Sparkles, Check, CheckCircle2, Circle, 
   ExternalLink, Gift, Clock, Flame, Dumbbell, Play, Pause, Volume2
 } from 'lucide-react';
+import PrizeWheel from './PrizeWheel';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -322,6 +323,22 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: WHEEL (Interactive Prize Wheel) */}
+          {type === 'wheel' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <PrizeWheel
+                day={day}
+                prizes={content.prizes || []}
+                buttonText={content.buttonText}
+              />
             </div>
           )}
 

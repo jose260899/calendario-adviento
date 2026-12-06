@@ -105,6 +105,13 @@ export default function App() {
     if (window.confirm('¿Quieres reiniciar los días abiertos para empezar de cero?')) {
       setOpenedDays([]);
       setRedeemedCoupons([]);
+      try {
+        Object.keys(localStorage).forEach((key) => {
+          if (key.startsWith('adviento_coquette_wheel_') || key.startsWith('adviento_coquette_choice_')) {
+            localStorage.removeItem(key);
+          }
+        });
+      } catch {}
     }
   };
 
