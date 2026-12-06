@@ -136,13 +136,13 @@ export const CALENDAR_DAYS = [
           emoji: '🥞',
           shortLabel: 'Merienda',
           label: 'Merienda rica (crep + zumo)',
-          description: 'Un crep bien rico con su zumo natural donde tú quieras. ¡Invito yo!'
+          description: 'Un crep bien rico con su zumito donde tú quieras. ¡Invito yo!'
         },
         {
           emoji: '💆‍♀️',
           shortLabel: 'Masajito',
           label: 'Masajito de 5 minutos',
-          description: '5 minutos de masaje donde tú mandes (espalda, hombros o antebrazos post-rocódromo) sin una sola queja.'
+          description: '5 minutos de masaje donde tú mandes (espalda, hombros...) sin una sola queja.'
         },
         {
           emoji: '🍫',
