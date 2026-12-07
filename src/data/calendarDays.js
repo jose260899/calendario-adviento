@@ -161,16 +161,19 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 8,
-    type: 'clue',
-    title: 'Pista Secreta: Hay algo para ti... 🕵️‍♀️🎀',
-    badge: 'Regalo Físico Oculto',
-    icon: 'Gift',
+    type: 'scratch',
+    title: 'Rasca y Gana: Masaje Pre-Running 🏃‍♀️🎀',
+    badge: 'Rasca & Gana',
+    icon: 'Sparkles',
     themeColor: 'from-rose-100 to-pink-200',
     content: {
-      riddle: '¿Dónde guardas aquello que siempre llevas a entrenar pero nunca sale a correr solo?',
-      hint: 'Revisa el bolsillo pequeño de tu bolsa del gimnasio / abrigo de correr.',
-      reward: 'Un detallito coquette para que entrenes más cómoda (coletero de seda / calcetines con lazo / tu barrita favorita).',
-      footer: '¡Ve a buscarlo antes de que te lo quite!'
+      subtitle: 'Hoy toca salir a correr juntos… ¡rasca la tarjeta antes de calzarte las zapatillas! ✨',
+      reward: {
+        emoji: '💆‍♀️🦵',
+        title: 'Masaje de Activación Pre-Running',
+        description: 'Antes de salir a correr tienes 5 minutitos de masaje activador en gemelos y piernas para salir con las pilas cargadas y cero pereza.',
+        footer: '¡Canjeable ahora mismo antes del rodaje! 💕'
+      }
     }
   },
   {

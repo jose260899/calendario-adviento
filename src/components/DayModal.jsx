@@ -5,6 +5,7 @@ import {
   ExternalLink, Gift, Clock, Flame, Dumbbell, Play, Pause, Volume2
 } from 'lucide-react';
 import PrizeWheel from './PrizeWheel';
+import ScratchCard from './ScratchCard';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -323,6 +324,18 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: SCRATCH (Interactive Scratch Card) */}
+          {type === 'scratch' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <ScratchCard day={day} reward={content.reward || {}} />
             </div>
           )}
 
