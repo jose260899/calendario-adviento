@@ -178,15 +178,33 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 9,
-    type: 'letter',
-    title: 'Lo que más admiro cuando te veo entrenar 🏋️‍♀️',
-    badge: 'Palabras de Corazón',
-    icon: 'Sparkles',
-    themeColor: 'from-pink-50 to-rose-50',
+    type: 'envelopes',
+    title: 'Elige tu Sobre Misterioso 💌🎀',
+    badge: '3 Sobres Sorpresa',
+    icon: 'Gift',
+    themeColor: 'from-pink-50 to-rose-100',
     content: {
-      subtitle: 'Eres más fuerte de lo que crees',
-      text: 'A veces te exiges muchísimo y te enfadas si un día las piernas no responden o el peso cuesta más. Pero yo desde fuera te miro y solo veo disciplina, superación y una tía increíble.\n\nMe encanta cómo te recoges el pelo con tu pinza antes de una serie pesada, cómo respiras hondo antes de salir a correr con frío, y esa sonrisa que pones cuando terminas reventada pero sabiendo que lo has bordado.',
-      quote: 'Tu constancia me inspira todos los días. 💖'
+      subtitle: 'Hay 3 sobres cerrados con un plan distinto en cada uno. Toca el que más te llame… ¡solo puedes abrir uno! ✨',
+      envelopes: [
+        {
+          emoji: '💆‍♀️✨',
+          title: 'Masaje de 8 minutos donde tú quieras',
+          description: 'Espalda, cuello, piernas, pies… tú eliges la zona y yo te doy 8 minutazos de masaje relax sin ninguna queja.',
+          footer: '¡Canjeable hoy o cuando más cargada estés! 💖'
+        },
+        {
+          emoji: '🌮😋',
+          title: 'Noche de Fajitas Ricas',
+          description: 'Preparamos unas fajitas bien cargadas y riquísimas para cenar juntos (yo me encargo de cocinar contigo y dejarlas de 10 o me puedes ayudar si quieres).',
+          footer: '¡Planazo de cena top! 🔥'
+        },
+        {
+          emoji: '🍪🎀',
+          title: 'Tarde de Crumbl Cookies Caseras',
+          description: 'Nos ponemos en modo pasteleros y hacemos unas Crumbl Cookies bien gorditas, tiernas y dulces para darnos un caprichazo.',
+          footer: '¡Manos a la masa y a disfrutar! 🥛✨'
+        }
+      ]
     }
   },
   {

@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import PrizeWheel from './PrizeWheel';
 import ScratchCard from './ScratchCard';
+import MysteryEnvelopes from './MysteryEnvelopes';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -324,6 +325,18 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: ENVELOPES (Pick 1 of 3 Mystery Envelopes) */}
+          {type === 'envelopes' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <MysteryEnvelopes day={day} envelopes={content.envelopes || []} />
             </div>
           )}
 

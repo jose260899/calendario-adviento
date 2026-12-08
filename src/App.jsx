@@ -107,7 +107,7 @@ export default function App() {
       setRedeemedCoupons([]);
       try {
         Object.keys(localStorage).forEach((key) => {
-          if (key.startsWith('adviento_coquette_wheel_') || key.startsWith('adviento_coquette_choice_') || key.startsWith('adviento_coquette_scratch_')) {
+          if (key.startsWith('adviento_coquette_wheel_') || key.startsWith('adviento_coquette_choice_') || key.startsWith('adviento_coquette_scratch_') || key.startsWith('adviento_coquette_envelope_')) {
             localStorage.removeItem(key);
           }
         });
