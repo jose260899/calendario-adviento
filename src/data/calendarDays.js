@@ -223,16 +223,42 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 11,
-    type: 'photo',
-    title: 'Nuestra versión: "Sudar con estilo" 👟',
-    badge: 'Foto & Recuerdo',
+    type: 'memory_trap',
+    title: '¿Te acuerdas de este día? 🕵️‍♀️📸',
+    badge: 'Examen de Memoria',
     icon: 'Camera',
     themeColor: 'from-pink-50 to-pink-100',
     content: {
-      imageUrl: 'https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=800&auto=format&fit=crop',
-      caption: 'Los mejores domingos son los de sudar juntos y luego no movernos del sofá.',
-      note: '¿Quién dijo que el running no puede ser coquette? Aquí tienes una foto de esas que demuestran que somos el mejor equipo de atletas.',
-      polaroidDate: 'Nuestras aventuras'
+      subtitle: 'He encontrado estas dos reliquias de nuestros inicios… a ver cómo tienes la memoria 👀',
+      photos: [
+        {
+          imageUrl: './fotos/dia-11-1.jpg',
+          caption: 'Modo motera desde los inicios 🏍️✨'
+        },
+        {
+          imageUrl: './fotos/dia-11-2.jpg',
+          caption: '¡De ruta y con cascos puestos! 💕'
+        }
+      ],
+      question: '¿Te acuerdas de qué día fue esta foto y qué estábamos haciendo?',
+      options: [
+        {
+          emoji: '🧠',
+          label: '¡Obvio! Me acuerdo perfectamente',
+          trapResponse: '¡MENTIRAAA! 😂🕵️‍♀️ Ni yo mismo me acuerdo de qué día fue esto ni qué estábamos haciendo… ¡pero qué monos éramos ya desde los inicios! 💕'
+        },
+        {
+          emoji: '🤔',
+          label: 'Me suena… pero dudo',
+          trapResponse: '¡Tranquila, es una trampa! 😂 Yo tampoco tengo ni idea de qué día fue esto… ¡pero oye, qué bien empezamos! 💕'
+        },
+        {
+          emoji: '🙈',
+          label: 'Ni idea jajaja',
+          trapResponse: '¡Tranquila, es una trampa! 😂 Yo tampoco tengo ni idea de qué día fue esto… ¡pero oye, qué bien empezamos! 💕'
+        }
+      ],
+      footerReward: '🎁 Premio por hacer memoria: ¡5 besitos! 😘'
     }
   },
   {
