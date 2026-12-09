@@ -208,20 +208,6 @@ export const CALENDAR_DAYS = [
     }
   },
   {
-    day: 10,
-    type: 'coupon',
-    title: 'Vale por: Desayuno Fit Coquette en la Cama 🥞',
-    badge: 'Vale Canjeable #3',
-    icon: 'UtensilsCrossed',
-    themeColor: 'from-amber-50 to-pink-50',
-    content: {
-      subtitle: 'Servicio de habitaciones VIP',
-      description: 'Tortitas de avena proteicas en forma de corazón, café recién hecho y fruta fresca cortada bonita, todo servido en la cama.',
-      terms: '• No tienes que mover un dedo hasta que acabes de comer\n• Incluye besos ilimitados mientras se cocina',
-      buttonText: 'Encargar Desayuno en la Cama 🥞'
-    }
-  },
-  {
     day: 11,
     type: 'memory_trap',
     title: '¿Te acuerdas de este día? 🕵️‍♀️📸',
@@ -245,20 +231,35 @@ export const CALENDAR_DAYS = [
         {
           emoji: '🧠',
           label: '¡Obvio! Me acuerdo perfectamente',
-          trapResponse: '¡A ver, a ver… cuéntame qué cenamos ese día entonces! 😂🕵️‍♀️ Era una mini-trampa para picarte, pero qué guapos íbamos ya desde los inicios 💕'
+          trapResponse: '¡A ver, a ver… cuéntame qué hicimos ese día entonces! 😏💕'
         },
         {
           emoji: '🤔',
           label: 'Me suena… pero dudo',
-          trapResponse: '¡Te pillé! 😂 Lo importante no es la fecha exacta, sino que desde los inicios ya hacíamos el mejor equipo en moto 💕'
+          trapResponse: '¡Te pillé! 😂 Lo importante no es la fecha exacta, sino que desde los inicios ya hacíamos el mejor equipo 💕'
         },
         {
           emoji: '🙈',
           label: 'Ni idea jajaja',
-          trapResponse: '¡Culpable! 😂 Pero te lo perdono porque desde los inicios ya estábamos guapísimos juntos 💕'
+          trapResponse: '¡Tranquila, es una trampa! 😂 Yo tampoco tengo ni idea de qué día fue esto… ¡pero oye, qué bien empezamos! 💕'
         }
       ],
       footerReward: '🎁 Premio por hacer memoria: ¡5 besitos! 😘'
+    }
+    
+  },
+  {
+    day: 10,
+    type: 'coupon',
+    title: 'Vale por: Desayuno Fit Coquette en la Cama 🥞',
+    badge: 'Vale Canjeable #3',
+    icon: 'UtensilsCrossed',
+    themeColor: 'from-amber-50 to-pink-50',
+    content: {
+      subtitle: 'Servicio de habitaciones VIP',
+      description: 'Tortitas de avena proteicas en forma de corazón, café recién hecho y fruta fresca cortada bonita, todo servido en la cama.',
+      terms: '• No tienes que mover un dedo hasta que acabes de comer\n• Incluye besos ilimitados mientras se cocina',
+      buttonText: 'Encargar Desayuno en la Cama 🥞'
     }
   },
   {
