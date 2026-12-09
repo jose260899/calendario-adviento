@@ -208,7 +208,7 @@ export const CALENDAR_DAYS = [
     }
   },
   {
-    day: 11,
+    day: 10,
     type: 'memory_trap',
     title: '¿Te acuerdas de este día? 🕵️‍♀️📸',
     badge: 'Examen de Memoria',
@@ -249,7 +249,7 @@ export const CALENDAR_DAYS = [
     
   },
   {
-    day: 10,
+    day: 11,
     type: 'coupon',
     title: 'Vale por: Desayuno Fit Coquette en la Cama 🥞',
     badge: 'Vale Canjeable #3',
