@@ -7,6 +7,7 @@ import {
 import PrizeWheel from './PrizeWheel';
 import ScratchCard from './ScratchCard';
 import MysteryEnvelopes from './MysteryEnvelopes';
+import MemoryTrap from './MemoryTrap';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -325,6 +326,24 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: MEMORY_TRAP (Photo Quiz with Plot Twist) */}
+          {type === 'memory_trap' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <MemoryTrap
+                day={day}
+                photos={content.photos || []}
+                question={content.question}
+                options={content.options || []}
+                footerReward={content.footerReward}
+              />
             </div>
           )}
 

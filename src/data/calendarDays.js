@@ -223,16 +223,42 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 11,
-    type: 'photo',
-    title: 'Nuestra versión: "Sudar con estilo" 👟',
-    badge: 'Foto & Recuerdo',
+    type: 'memory_trap',
+    title: '¿Te acuerdas de este día? 🕵️‍♀️📸',
+    badge: 'Examen de Memoria',
     icon: 'Camera',
     themeColor: 'from-pink-50 to-pink-100',
     content: {
-      imageUrl: 'https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=800&auto=format&fit=crop',
-      caption: 'Los mejores domingos son los de sudar juntos y luego no movernos del sofá.',
-      note: '¿Quién dijo que el running no puede ser coquette? Aquí tienes una foto de esas que demuestran que somos el mejor equipo de atletas.',
-      polaroidDate: 'Nuestras aventuras'
+      subtitle: 'He encontrado estas dos reliquias de nuestros inicios… a ver cómo tienes la memoria 👀',
+      photos: [
+        {
+          imageUrl: './fotos/dia-11-1.jpg',
+          caption: 'Modo motera desde los inicios 🏍️✨'
+        },
+        {
+          imageUrl: './fotos/dia-11-2.jpg',
+          caption: '¡De ruta y con cascos puestos! 💕'
+        }
+      ],
+      question: '¿Te acuerdas de qué día fue esta foto y qué estábamos haciendo?',
+      options: [
+        {
+          emoji: '🧠',
+          label: '¡Obvio! Me acuerdo perfectamente',
+          trapResponse: '¡A ver, a ver… cuéntame qué cenamos ese día entonces! 😂🕵️‍♀️ Era una mini-trampa para picarte, pero qué guapos íbamos ya desde los inicios 💕'
+        },
+        {
+          emoji: '🤔',
+          label: 'Me suena… pero dudo',
+          trapResponse: '¡Te pillé! 😂 Lo importante no es la fecha exacta, sino que desde los inicios ya hacíamos el mejor equipo en moto 💕'
+        },
+        {
+          emoji: '🙈',
+          label: 'Ni idea jajaja',
+          trapResponse: '¡Culpable! 😂 Pero te lo perdono porque desde los inicios ya estábamos guapísimos juntos 💕'
+        }
+      ],
+      footerReward: '🎁 Premio por hacer memoria: ¡5 besitos! 😘'
     }
   },
   {
