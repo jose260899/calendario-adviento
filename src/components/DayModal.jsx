@@ -8,6 +8,7 @@ import PrizeWheel from './PrizeWheel';
 import ScratchCard from './ScratchCard';
 import MysteryEnvelopes from './MysteryEnvelopes';
 import MemoryTrap from './MemoryTrap';
+import AnniversaryReveal from './AnniversaryReveal';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -327,6 +328,11 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                 </div>
               )}
             </div>
+          )}
+
+          {/* TYPE: ANNIVERSARY (Hold Heart to Reveal Special Photo & Phrase) */}
+          {type === 'anniversary' && (
+            <AnniversaryReveal day={day} content={content} />
           )}
 
           {/* TYPE: MEMORY_TRAP (Photo Quiz with Plot Twist) */}

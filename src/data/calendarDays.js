@@ -250,16 +250,20 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 11,
-    type: 'coupon',
-    title: 'Vale por: Desayuno Fit Coquette en la Cama 🥞',
-    badge: 'Vale Canjeable #3',
-    icon: 'UtensilsCrossed',
-    themeColor: 'from-amber-50 to-pink-50',
+    type: 'anniversary',
+    title: '¡Felices 2 Años Juntos, Mi Amor! 💖🥂',
+    badge: '2º Aniversario',
+    icon: 'Heart',
+    themeColor: 'from-rose-100 to-amber-100',
     content: {
-      subtitle: 'Servicio de habitaciones VIP',
-      description: 'Tortitas de avena proteicas en forma de corazón, café recién hecho y fruta fresca cortada bonita, todo servido en la cama.',
-      terms: '• No tienes que mover un dedo hasta que acabes de comer\n• Incluye besos ilimitados mientras se cocina',
-      buttonText: 'Encargar Desayuno en la Cama 🥞'
+      lockBadge: '11 de Diciembre • ¡2 Años Juntos!',
+      lockPrompt: 'Hoy hacemos 2 años juntos… mantén pulsado el corazón para abrir este recuerdo tan nuestro 💕',
+      anniversaryTag: '¡2 Años de Nosotros!',
+      imageUrl: './fotos/dia-11-aniversario.jpg',
+      imageCaption: '2 años contigo y los que nos quedan… 💕',
+      polaroidDate: '11 de Diciembre • 2º Aniversario',
+      phrase: 'Dos años de risas, viajes (aunque seguimos esperando nuestro viajecito solos y sin ponernos malitos), rutas, entrenos y de ser equipo en todo. Gracias por hacer que cada día a tu lado sea el mejor de todos, mi malvadita.',
+      quote: 'Te quiero muchísimo hoy y siempre. 🎀🥂✨'
     }
   },
   {

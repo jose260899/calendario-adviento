@@ -40,6 +40,7 @@ export default function DayCard({ dayData, isUnlocked, isOpened, isToday, isDece
   };
 
   const isGrandFinale = dayData.day === 24;
+  const isAnniversary = dayData.day === 11;
 
   return (
     <div className="relative group">
@@ -56,18 +57,24 @@ export default function DayCard({ dayData, isUnlocked, isOpened, isToday, isDece
           wiggling ? 'animate-wiggle' : ''
         } ${
           isOpened
-            ? 'bg-white/95 border-2 border-coquette-300 shadow-sm'
+            ? isAnniversary
+              ? 'bg-gradient-to-br from-rose-50 via-white to-amber-50 border-2 border-rose-300 shadow-sm'
+              : 'bg-white/95 border-2 border-coquette-300 shadow-sm'
             : isUnlocked
             ? isGrandFinale
               ? 'bg-gradient-to-br from-coquette-300 via-rose-300 to-coquette-400 border-2 border-coquette-400 shadow-coquette-lg animate-pulse-subtle text-white'
+              : isAnniversary
+              ? 'bg-gradient-to-br from-rose-200 via-pink-100 to-amber-100 border-2 border-rose-400 shadow-coquette-lg animate-pulse-subtle'
               : 'bg-white border-2 border-coquette-300 shadow-coquette hover:shadow-coquette-lg hover:-translate-y-1'
+            : isAnniversary
+            ? 'bg-gradient-to-br from-rose-50 to-amber-50/70 border border-rose-200 opacity-85 shadow-none cursor-not-allowed'
             : 'bg-cream-100/70 border border-coquette-200/60 opacity-75 shadow-none cursor-not-allowed'
         }`}
       >
         {/* Ribbon Bow Decoration on Top */}
         <div className="w-full flex justify-between items-center text-xs">
           <span className="text-sm select-none">
-            {isGrandFinale ? '👑' : '🎀'}
+            {isGrandFinale ? '👑' : isAnniversary ? '💖' : '🎀'}
           </span>
           {isOpened ? (
             <span className="flex items-center justify-center w-5 h-5 bg-coquette-100 text-coquette-600 rounded-full">
