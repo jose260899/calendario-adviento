@@ -269,53 +269,49 @@ export const CALENDAR_DAYS = [
   {
     day: 12,
     type: 'mood_booster',
-    title: 'Botón de Emergencia: Anti-Mala Llets 🚨🎀',
-    badge: 'Modo Buen Rollo',
+    title: 'Botón de Emergencia: Anti-Mala Llets de Jose 🚨🎀',
+    badge: 'Prohibido Enfadarse',
     icon: 'Sparkles',
     themeColor: 'from-pink-100 to-rose-100',
     content: {
-      subtitle: 'Válido de por vida. Púlsalo todas las veces seguidas que necesites hasta que se te escape una sonrisa ✨',
-      buttonText: 'Botón Anti-Mala Llets',
+      subtitle: 'Úsalo cada vez que a Jose le entre el modo mala llets. ¡Al pulsarlo queda oficialmente prohibido que me enfade! ✨',
+      buttonText: 'Desactivar Mala Llets',
       messages: [
         {
+          emoji: '🏳️',
+          text: '¡ORDEN OFICIAL! Queda terminantemente prohibido que Jose se enfade. Tienes que darme un abrazo ahora mismo.'
+        },
+        {
           emoji: '😘',
-          text: 'Recordatorio oficial: incluso cuando te pones en modo malvadita, sigues siendo la tía más guapa del mundo.'
-        },
-        {
-          emoji: '🐾',
-          text: 'Respira hondo… piensa en la carita del petito durmiendo y en que hoy te esperan abrazos gratis.'
-        },
-        {
-          emoji: '🧗‍♀️',
-          text: 'Si hoy el día se pone cuesta arriba, acuérdate de cómo te sacas las naranjas en el roco. ¡No hay quien te pare!'
-        },
-        {
-          emoji: '🤗',
-          text: 'Vale automático por un abrazo apretado de 30 segundos ahora mismo (sin hablar, solo recargando pilas).'
-        },
-        {
-          emoji: '🏍️',
-          text: '¿Sabes qué arregla casi todo? Casco puesto, ruta en moto contigo detrás y cero preocupaciones.'
-        },
-        {
-          emoji: '😜',
-          text: 'Alerta de mala llets detectada: tienes permiso para quejarte 2 minutos, pero luego me debes un besito.'
-        },
-        {
-          emoji: '🏃‍♀️',
-          text: 'Eres fuerte, constante y capaz de todo… aunque a veces te exijas demasiado. ¡Estoy súper orgulloso de ti!'
-        },
-        {
-          emoji: '🍫',
-          text: 'Diagnóstico científico: el 80% del mala llets se cura con algo rico de comer y un poco de mimo.'
-        },
-        {
-          emoji: '💖',
-          text: '2 años juntos y cada día me gusta más ser tu compañero de equipo (incluso cuando nos picamos).'
+          text: 'Alarma desactivada: Jose debe respirar hondo, sonreír y dar 3 besitos obligatorios a su chica.'
         },
         {
           emoji: '👑',
-          text: 'Hoy no hace falta que seas perfecta, solo que te dejes cuidar un poquito por mí. Te quiero muchísimo.'
+          text: 'Comodín de hoy: en esta mini-discusión, tú tienes razón automáticamente y yo me callo con una sonrisa.'
+        },
+        {
+          emoji: '🐾',
+          text: 'El petito y tu malvadita han votado por unanimidad: se acabó el mala llets de Jose por hoy.'
+        },
+        {
+          emoji: '😂',
+          text: 'Modo gruñón bloqueado durante las próximas 24 horas. Penalización por reírse poco: cosquillitas o masaje.'
+        },
+        {
+          emoji: '🧸',
+          text: 'Nivel de mala llets reducido al 0%. Diagnóstico: a Jose le falta un abrazo apretado de 20 segundos.'
+        },
+        {
+          emoji: '🎀',
+          text: 'Este botón tiene poder legal en casa: si lo pulsas, me toca pedir perdón aunque sea por hacer el tonto.'
+        },
+        {
+          emoji: '🍫',
+          text: 'Tregua oficial: dejamos las tonterías a un lado y hoy mandas tú en el plan de sofá o paseo.'
+        },
+        {
+          emoji: '💖',
+          text: 'Aunque a veces me salga el mala llets, te quiero muchísimo y eres lo mejor que tengo. ¡Fin del enfado!'
         }
       ]
     }

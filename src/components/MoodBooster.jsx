@@ -63,7 +63,7 @@ export default function MoodBooster({ messages, buttonText }) {
       ) : (
         <div className="bg-coquette-50/60 border border-dashed border-coquette-200 rounded-2xl p-3 text-xs text-coquette-700 flex items-center justify-center gap-1.5">
           <HeartHandshake className="w-4 h-4 text-coquette-500 shrink-0" />
-          <span>Úsalo cada vez que te entre el modo mala llets (o cuando te apetezca) 💕</span>
+          <span>Úsalo cada vez que a Jose le entre el modo mala llets 💕</span>
         </div>
       )}
     </div>
