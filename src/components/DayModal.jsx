@@ -9,6 +9,7 @@ import ScratchCard from './ScratchCard';
 import MysteryEnvelopes from './MysteryEnvelopes';
 import MemoryTrap from './MemoryTrap';
 import AnniversaryReveal from './AnniversaryReveal';
+import MoodBooster from './MoodBooster';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -327,6 +328,21 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: MOOD_BOOSTER (Anti-Mala Llets Infinite Button) */}
+          {type === 'mood_booster' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <MoodBooster
+                messages={content.messages || []}
+                buttonText={content.buttonText}
+              />
             </div>
           )}
 

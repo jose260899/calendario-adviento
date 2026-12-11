@@ -268,19 +268,55 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 12,
-    type: 'mission',
-    title: 'Misión: Rodaje "Ritmo Cháchara" + Café ☕🏃‍♀️',
-    badge: 'Cita en Zapatillas',
-    icon: 'Compass',
-    themeColor: 'from-pink-50 to-rose-100',
+    type: 'mood_booster',
+    title: 'Botón de Emergencia: Anti-Mala Llets 🚨🎀',
+    badge: 'Modo Buen Rollo',
+    icon: 'Sparkles',
+    themeColor: 'from-pink-100 to-rose-100',
     content: {
-      plan: 'Rodaje suave a ritmo conversacional (Zona 2 real, nada de picarse).',
-      destination: 'Terminar en una cafetería bonita para pedir matcha o café de especialidad con tostada rica.',
-      rule: 'Prohibido mirar el reloj para ver los ritmos; hoy solo importa charlar y disfrutar de la mañana juntos.',
-      checklist: [
-        'Ropa de correr calentita y cómoda',
-        'Ritmo donde podamos hablar sin ahogarnos',
-        'El café y las tostadas van por mi cuenta ☕'
+      subtitle: 'Válido de por vida. Púlsalo todas las veces seguidas que necesites hasta que se te escape una sonrisa ✨',
+      buttonText: 'Botón Anti-Mala Llets',
+      messages: [
+        {
+          emoji: '😘',
+          text: 'Recordatorio oficial: incluso cuando te pones en modo malvadita, sigues siendo la tía más guapa del mundo.'
+        },
+        {
+          emoji: '🐾',
+          text: 'Respira hondo… piensa en la carita del petito durmiendo y en que hoy te esperan abrazos gratis.'
+        },
+        {
+          emoji: '🧗‍♀️',
+          text: 'Si hoy el día se pone cuesta arriba, acuérdate de cómo te sacas las naranjas en el roco. ¡No hay quien te pare!'
+        },
+        {
+          emoji: '🤗',
+          text: 'Vale automático por un abrazo apretado de 30 segundos ahora mismo (sin hablar, solo recargando pilas).'
+        },
+        {
+          emoji: '🏍️',
+          text: '¿Sabes qué arregla casi todo? Casco puesto, ruta en moto contigo detrás y cero preocupaciones.'
+        },
+        {
+          emoji: '😜',
+          text: 'Alerta de mala llets detectada: tienes permiso para quejarte 2 minutos, pero luego me debes un besito.'
+        },
+        {
+          emoji: '🏃‍♀️',
+          text: 'Eres fuerte, constante y capaz de todo… aunque a veces te exijas demasiado. ¡Estoy súper orgulloso de ti!'
+        },
+        {
+          emoji: '🍫',
+          text: 'Diagnóstico científico: el 80% del mala llets se cura con algo rico de comer y un poco de mimo.'
+        },
+        {
+          emoji: '💖',
+          text: '2 años juntos y cada día me gusta más ser tu compañero de equipo (incluso cuando nos picamos).'
+        },
+        {
+          emoji: '👑',
+          text: 'Hoy no hace falta que seas perfecta, solo que te dejes cuidar un poquito por mí. Te quiero muchísimo.'
+        }
       ]
     }
   },
