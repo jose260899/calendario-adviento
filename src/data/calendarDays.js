@@ -319,15 +319,15 @@ export const CALENDAR_DAYS = [
   {
     day: 13,
     type: 'coupon',
-    title: 'Vale por: Siesta Post-Entreno sin Culpa 🧸',
-    badge: 'Vale Canjeable #4',
-    icon: 'Moon',
-    themeColor: 'from-purple-50 to-pink-50',
+    title: 'Vale por: 24h Libre de Fregadero 🍽️🫧',
+    badge: 'Día Sin Platos',
+    icon: 'Sparkles',
+    themeColor: 'from-blue-50 to-pink-100',
     content: {
-      subtitle: 'Recuperación muscular de élite',
-      description: 'Manta suave, persianas bajadas, modo avión en el móvil y siesta abrazados sin alarmas.',
-      terms: '• La ciencia dice que el músculo crece descansando\n• Modo cucharita obligatorio',
-      buttonText: 'Activar Modo Hibernación 🛌'
+      subtitle: 'Inmunidad total contra el estropajo',
+      description: 'Hoy (o el día que tú elijas) tus manitas coquette no tocan ni un plato, ni un vaso, ni una sartén. Desayuno, comida y cena: todo lo friego y lo recojo yo sin rechistar.',
+      terms: '• Incluye platos, cubiertos, sartenes y hasta el túper rebelde\n• Prohibido que Jose ponga cara de sufrimiento al fregar\n• Válido durante 24 horas completas desde que lo canjees',
+      buttonText: 'Soltar el Estropajo Ahora 👑🫧'
     }
   },
   {
