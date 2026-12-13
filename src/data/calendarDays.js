@@ -332,17 +332,46 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 14,
-    type: 'music',
-    title: 'La Canción de la Vuelta a la Calma 🌸',
-    badge: 'Momento Relax',
-    icon: 'Music',
+    type: 'wheel',
+    title: '¡Segunda Ruleta Coquette! 🎡💄',
+    badge: 'Ruleta Sorpresa #2',
+    icon: 'Sparkles',
     themeColor: 'from-rose-50 to-pink-100',
     content: {
-      songTitle: 'Para cuando nos estiramos en la esterilla al atardecer',
-      recommendation: 'Música suave para desconectar la mente y sentir el cuerpo relajarse.',
-      dedication: 'Me encanta ese momento cuando se apagan las luces del gym o volvemos a casa en el coche de noche con las manos agarradas sobre la palanca.',
-      spotifyQuery: 'chill acoustic romance',
-      spotifyUrl: 'https://open.spotify.com'
+      subtitle: 'Como la primera te gustó tanto… ¡aquí va otra oportunidad! Solo 1 giro ✨',
+      buttonText: '¡Girar la Ruleta! 🎡💄',
+      prizes: [
+        {
+          emoji: '👁️',
+          shortLabel: 'Rímel',
+          label: 'Un rímel nuevo',
+          description: 'El rímel que tú elijas para lucir unas pestañazas increíbles. ¡Capricho beauty desbloqueado! 🎀'
+        },
+        {
+          emoji: '🧁',
+          shortLabel: 'Merienda',
+          label: 'Merienda dulce a tu gusto',
+          description: 'Chocolate caliente, gofre, tortitas o el capricho dulce que te apetezca esta tarde. ☕'
+        },
+        {
+          emoji: '🦶',
+          shortLabel: 'Masaje pies',
+          label: 'Masaje de pies (5 min)',
+          description: '5  minutazos de masaje en los pies en la cama mientras tú solo te preocupas de descansar. 🛋️'
+        },
+        {
+          emoji: '👨‍🍳',
+          shortLabel: 'Sin cocinar',
+          label: 'Comodín: Hoy cocina Jose',
+          description: 'Hoy no mueves un dedo en la cocina: preparo la cena de principio a fin y la dejo recogida. 💕'
+        },
+        {
+          emoji: '💆‍♂️',
+          shortLabel: 'Masaje Jose',
+          label: 'Rascar Jose (5 min)',
+          description: '¡Se giraron las tornas! Hoy le debes 5 minutos de rascar a Jose sin poner cara de mala llets. 😜'
+        }
+      ]
     }
   },
   {
