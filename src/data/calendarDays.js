@@ -376,16 +376,16 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 15,
-    type: 'clue',
-    title: 'Pista Secreta: Revisa tu mesita de noche 🌙🎀',
-    badge: 'Regalo Físico Oculto',
+    type: 'coupon',
+    title: 'Vale por: 1 Hora de Tiendas sin Resoplar 🛍️🎀',
+    badge: 'Modo Paciencia VIP',
     icon: 'Gift',
     themeColor: 'from-pink-100 to-rose-200',
     content: {
-      riddle: '¿Qué hidrata tus labios cuando el viento del invierno azota en las tiradas largas?',
-      hint: 'Busca bajo tu almohada o en el cajón de las cremas.',
-      reward: 'Un bálsamo o hidratante súper cuqui para que el frío no te pare.',
-      footer: '¡Abre el paquete despacito y disfruta del olor!'
+      subtitle: 'Acompañante oficial con sonrisa garantizada',
+      description: 'Te acompaño de tiendas (Primor, ropa o donde tú mandes) con cero enfados, cero prisas y cero resoplidos… ¡solamente durante 1 hora exacta!',
+      terms: '• Duración máxima: 1 hora de reloj (al minuto 61 no garantizo nada 😂)\n• Incluye sujetarte el bolso y opinar con cariño\n• Prohibido mirar el reloj ni poner cara de mala llets',
+      buttonText: 'Activar Hora de Tiendas 🛍️✨'
     }
   },
   {
