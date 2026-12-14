@@ -383,7 +383,7 @@ export const CALENDAR_DAYS = [
     themeColor: 'from-pink-100 to-rose-200',
     content: {
       subtitle: 'Acompañante oficial con sonrisa garantizada',
-      description: 'Te acompaño de tiendas (Primor, ropa o donde tú mandes) con cero enfados, cero prisas y cero resoplidos… ¡solamente durante 1 hora exacta!',
+      description: 'Te acompaño de tiendas (Ropa o donde tú mandes) con cero enfados, cero prisas y cero resoplidos… ¡solamente durante 1 hora exacta!',
       terms: '• Duración máxima: 1 hora de reloj (al minuto 61 no garantizo nada 😂)\n• Incluye sujetarte el bolso y opinar con cariño\n• Prohibido mirar el reloj ni poner cara de mala llets',
       buttonText: 'Activar Hora de Tiendas 🛍️✨'
     }
