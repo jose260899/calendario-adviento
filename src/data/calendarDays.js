@@ -391,19 +391,14 @@ export const CALENDAR_DAYS = [
   {
     day: 16,
     type: 'letter',
-    title: 'Las 5 cosas que me vuelven loco de ti 🥰',
-    badge: 'Top 5 de Mi Chica',
+    title: 'Tratado de Paz Oficial 🕊️💖',
+    badge: 'Tregua & Mimos',
     icon: 'Heart',
     themeColor: 'from-rose-50 to-pink-100',
     content: {
-      items: [
-        '1. La energía y la sonrisa con la que me recibes siempre.',
-        '2. Cómo te concentras antes de levantar una barra pesada.',
-        '3. Tu estilo para combinar conjuntos de entreno con accesorios monos.',
-        '4. Que seas mi apoyo cuando a mí me cuesta motivarme.',
-        '5. Tus abrazos cuando estamos cansados: son mi lugar favorito en el mundo.'
-      ],
-      quote: 'Gracias por ser mi persona y mi compañera de vida. 🎀'
+      subtitle: 'Porque nosotros siempre somos más fuertes que cualquier tontería',
+      text: 'A veces nos picamos, somos cabezotas o nos sale el carácter… pero cuando se pasa el calentón, lo único que tengo claro es que no quiero estar enfadado contigo ni un minuto más.\n\nNo importa quién tuviera razón: tú eres mi persona favorita, mi compañera de equipo y con quien quiero estar bien siempre. Hoy te debo un abrazo bien largo de esos que lo reinician todo.',
+      quote: 'Borremos las tonterías de ayer. Te quiero muchísimo, mi malvadita. 🎀💕'
     }
   },
   {
