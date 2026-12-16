@@ -152,14 +152,14 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
             <div className="flex flex-col items-center">
               {/* Polaroid Frame */}
               <div className="bg-white p-3 pb-5 rounded-lg shadow-md border border-neutral-200 w-full transform rotate-[-1deg] transition-transform hover:rotate-0">
-                <div className="aspect-[4/3] w-full overflow-hidden rounded bg-pink-100 relative">
+                <div className={`${content.imageAspect || 'aspect-[4/3]'} w-full overflow-hidden rounded bg-pink-100 relative`}>
                   <img
                     src={content.imageUrl}
                     alt={content.caption}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full object-cover ${content.imagePosition || 'object-center'}`}
                   />
                   <div className="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-coquette-700 px-2 py-0.5 rounded-full shadow-xs">
-                    💕 Nosotros
+                    {content.imageTag || '💕 Nosotros'}
                   </div>
                 </div>
                 <div className="mt-3 text-center">
