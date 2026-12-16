@@ -455,15 +455,17 @@ export const CALENDAR_DAYS = [
   {
     day: 18,
     type: 'photo',
-    title: 'El mejor equipo de ruta y de vida 🏍️💨💕',
-    badge: 'Nuestras Aventuras',
+    title: 'Mis dos amores en una sola foto 🐾💖',
+    badge: 'Foto & Recuerdo',
     icon: 'Camera',
     themeColor: 'from-pink-50 to-rose-50',
     content: {
-      imageUrl: './fotos/pareja-motos.jpg',
-      caption: 'Mil curvas, mil metas y siempre a tu lado.',
-      note: 'No solo compartimos entrenos, kilómetros y barras: compartimos la vida entera y cada aventura en moto o donde sea. Eres mi compañera de ruta favorita para siempre.',
-      polaroidDate: 'Nuestras Rutas'
+      imageUrl: './fotos/dia-18.jpg',
+      imageAspect: 'aspect-[3/4]',
+      imageTag: '🐾 Mis favoritos',
+      caption: 'Con la pelotita y la mejor mami del mundo.',
+      note: 'Esta foto lo tiene todo: tú preciosísima, el petito feliz con su pelota y ese día tan guay paseando juntos. Qué suerte tengo de teneros a los dos.',
+      polaroidDate: 'Mis Personas Favoritas'
     }
   },
   {
