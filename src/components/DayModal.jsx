@@ -10,6 +10,7 @@ import MysteryEnvelopes from './MysteryEnvelopes';
 import MemoryTrap from './MemoryTrap';
 import AnniversaryReveal from './AnniversaryReveal';
 import MoodBooster from './MoodBooster';
+import CoupleQuiz from './CoupleQuiz';
 
 export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed }) {
   const [completedSteps, setCompletedSteps] = useState({});
@@ -328,6 +329,22 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TYPE: QUIZ (Couple Mini Quiz) */}
+          {type === 'quiz' && (
+            <div className="space-y-3">
+              {content.subtitle && (
+                <p className="text-xs text-neutral-600 text-center leading-relaxed px-1">
+                  {content.subtitle}
+                </p>
+              )}
+              <CoupleQuiz
+                day={day}
+                questions={content.questions || []}
+                reward={content.reward || {}}
+              />
             </div>
           )}
 

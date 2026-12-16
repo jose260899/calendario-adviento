@@ -403,16 +403,53 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 17,
-    type: 'coupon',
-    title: 'Vale por: Snack de Antojo Post-Entreno Patrocinado 🍫',
-    badge: 'Vale Canjeable #5',
+    type: 'quiz',
+    title: 'Mini-Quiz de Pareja: ¿Quién de los dos...? ❓🎀',
+    badge: 'Quiz & Premio',
     icon: 'Sparkle',
     themeColor: 'from-pink-50 to-amber-50',
     content: {
-      subtitle: 'Antojos sin remordimientos',
-      description: 'El dulce, helado, barrita premium o merienda que se te antoje hoy. Yo voy a comprártelo donde haga falta.',
-      terms: '• No se cuentan calorías hoy\n• Se disfruta con ganas',
-      buttonText: 'Pedir mi Antojo Ahora 🍩'
+      subtitle: '4 preguntas rápidas sobre nosotros. Responde con sinceridad para desbloquear tu premio ✨',
+      questions: [
+        {
+          question: '1. ¿Quién es más mala llet?',
+          options: [
+            { emoji: '👧', label: 'Yo (mi malvadita)' },
+            { emoji: '👦', label: 'Jose' },
+            { emoji: '🤝', label: 'Los dos por igual 😂' }
+          ]
+        },
+        {
+          question: '2. ¿Quién es más constante?',
+          options: [
+            { emoji: '👧', label: 'Yo' },
+            { emoji: '👦', label: 'Jose' },
+            { emoji: '💪', label: 'Empate técnico' }
+          ]
+        },
+        {
+          question: '3. ¿Quién es más molón / molona?',
+          options: [
+            { emoji: '👧', label: 'Yo, obvio 💅' },
+            { emoji: '👦', label: 'Jose 😎' },
+            { emoji: '✨', label: 'Los dos somos unos rechulones' }
+          ]
+        },
+        {
+          question: '4. ¿Quién no va a saltarse ni un entrenamiento hasta el DEKA?',
+          options: [
+            { emoji: '🏃‍♀️', label: '¡Yo, a tope!' },
+            { emoji: '🔥', label: 'Jose' },
+            { emoji: '🏆', label: '¡Ninguno de los dos! A reventar el DEKA juntos' }
+          ]
+        }
+      ],
+      reward: {
+        emoji: '😘🎀',
+        title: '¡5 besitos coquettes o 3 min de cosquillitas!',
+        description: 'Respondas lo que respondas, ¡te has ganado el premio! Tú eliges si quieres 5 besitos coquettes o 3 minutos de cosquillitas.',
+        footer: '¡Válido hoy mismo y a darlo todo hasta el DEKA! 💪💕'
+      }
     }
   },
   {
