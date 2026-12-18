@@ -471,18 +471,19 @@ export const CALENDAR_DAYS = [
   {
     day: 19,
     type: 'mission',
-    title: 'Misión: Sesión de Estiramientos con Velas 🕯️🧘‍♀️',
-    badge: 'Relax & Bienestar',
-    icon: 'Sparkles',
-    themeColor: 'from-purple-50 to-pink-100',
+    title: 'Misión: Rodaje Sábado en Pareja 🏃‍♀️💕',
+    badge: 'Sumando para el DEKA',
+    icon: 'Flame',
+    themeColor: 'from-pink-50 to-rose-100',
     content: {
-      ambiance: 'Luces apagadas, una vela con olor rico y música suave.',
-      routine: '15 minutos de movilidad de caderas, isquios y espalda.',
-      extra: 'Te ayudo a profundizar los estiramientos con cuidado para que te sientas flotando.',
+      difficulty: 'Team DEKA 💪🎀',
+      objective: 'Hoy salimos a correr juntos para sumar kilómetros y disfrutar de la mañana sin prisas. Yo me encargo de animarte en cada metro (y de llevar el ritmo que tú mandes).',
+      penalty: 'Quien se queje primero del frío o del cansancio le debe 5 besitos al otro al terminar 😘',
       checklist: [
-        'Encender la velita perfumada',
-        'Esterilla doble para los dos',
-        'Cero teléfonos durante la sesión'
+        'Calzarse las zapatillas y vencer la pereza del sábado 👟',
+        'Disfrutar del rodaje juntos (charlando o sufriendo en equipo) 💬',
+        'Chocar esos cinco al cruzar nuestra meta imaginaria 🖐️',
+        'Recompensa gratis al llegar a casa: ducha calentita + abrazo apretado 💕'
       ]
     }
   },
