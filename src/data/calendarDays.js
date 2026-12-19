@@ -490,15 +490,28 @@ export const CALENDAR_DAYS = [
   {
     day: 20,
     type: 'coupon',
-    title: 'Vale por: Lavar y preparar tu Shaker / Bidones 🫧',
-    badge: 'Vale Canjeable #6',
+    title: 'Vale VIP de Domingo: Tú Mandas 🐾🛋️',
+    badge: 'Tú Eliges Hoy',
     icon: 'Sparkles',
     themeColor: 'from-blue-50 to-pink-100',
     content: {
-      subtitle: 'El acto de servicio más sincero',
-      description: 'La tarea más odiada del mundo fitness: fregar el shaker olvidado o rellenar electrolitos. Hoy lo hago yo sin rechistar.',
-      terms: '• Quedará impecable y oliendo a limpio\n• Te lo dejo listo para tu próximo entreno',
-      buttonText: 'Darle el Shaker Sucio a Jose 🧴'
+      subtitle: 'Hoy decides si sales a los recados o te quedas en casa',
+      description: 'Bajar a comprar, pasear al petito o cualquier recado que surja hoy: tú decides si te apetece venir o prefieres quedarte tranquila en casa.',
+      optionsTitle: '¿Qué te apetece hacer hoy? 🎀',
+      options: [
+        {
+          emoji: '🛍️',
+          label: 'Te acompaño',
+          subtitle: 'Vamos juntos a los recados'
+        },
+        {
+          emoji: '🛋️',
+          label: 'Me quedo en casa',
+          subtitle: 'Calentita y sin mover un dedo'
+        }
+      ],
+      terms: '• Si te quedas en casa, yo me encargo de comprar, paseos y recados\n• Si te apetece venir, vamos juntos sin prisas\n• Cero presiones elijas lo que elijas 💕',
+      buttonText: 'Confirmar mi Plan de Domingo 🎀'
     }
   },
   {
