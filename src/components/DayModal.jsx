@@ -147,6 +147,42 @@ export default function DayModal({ dayData, onClose, onRedeemCoupon, isRedeemed 
 
         {/* Dynamic Content Based on Type */}
         <div className="my-2 flex-1">
+          {/* TYPE: VIDEO */}
+          {type === 'video' && (
+            <div className="flex flex-col items-center">
+              <div className="bg-white p-3 pb-5 rounded-lg shadow-md border border-neutral-200 w-full transform rotate-[-0.5deg] transition-transform hover:rotate-0">
+                <div className="w-full overflow-hidden rounded bg-black relative">
+                  <video
+                    src={content.videoUrl}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="w-full max-h-[55vh] object-contain mx-auto"
+                  />
+                  <div className="absolute top-2 left-2 bg-white/90 backdrop-blur-xs text-[10px] font-bold text-coquette-700 px-2 py-0.5 rounded-full shadow-xs pointer-events-none">
+                    {content.videoTag || '🎥 Archivo Clasificado'}
+                  </div>
+                </div>
+                <div className="mt-3 text-center">
+                  <p className="font-cursive text-xl text-coquette-800 leading-tight">
+                    {content.caption}
+                  </p>
+                  {content.polaroidDate && (
+                    <p className="text-[10px] text-neutral-400 mt-1 font-mono uppercase">
+                      {content.polaroidDate}
+                    </p>
+                  )}
+                </div>
+              </div>
+
+              {content.note && (
+                <div className="mt-4 p-3 bg-coquette-50/70 border border-coquette-100 rounded-2xl text-xs text-coquette-900 leading-relaxed text-center italic">
+                  "{content.note}"
+                </div>
+              )}
+            </div>
+          )}
+
           {/* TYPE: PHOTO */}
           {type === 'photo' && (
             <div className="flex flex-col items-center">

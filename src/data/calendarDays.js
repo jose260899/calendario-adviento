@@ -516,23 +516,18 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 21,
-    type: 'recipe',
-    title: 'Receta: Avena Calentita de Galleta y Canela 🥣✨',
-    badge: 'Desayuno Navideño Fit',
-    icon: 'Coffee',
-    themeColor: 'from-amber-50 to-pink-50',
+    type: 'video',
+    title: '¡Archivo Clasificado! Pillada en Cámara 🎥😂',
+    badge: 'Prueba Irrefutable',
+    icon: 'Camera',
+    themeColor: 'from-red-50 to-pink-100',
     content: {
-      subtitle: 'Sabor a Navidad para recargar glucógeno',
-      prepTime: '5 minutos en cazuela',
-      ingredients: [
-        '40g de copos de avena finos',
-        'Leche templada con canela en rama y ralladura de naranja',
-        '1 cucharada de crema de almendras o cacahuete',
-        '1 scoop de proteína sabor galleta o vainilla',
-        'Frambuesas frescas por encima'
-      ],
-      instructions: 'La textura cremosa perfecta para las mañanas frías antes de ir a entrenar.',
-      coquetteTouch: 'Se come con cuchara dorada y sonriendo. 🎀'
+      videoUrl: './fotos/dia-21.mp4',
+      videoTag: '🎥 Prueba #1',
+      caption: 'Mucho decir que eres súper roja pero… 👀😂',
+      polaroidDate: 'Material Confidencial',
+      note: 'Estás condenada a ser fascista para toda la vida... Marsellese moros de mierda. ¡Te pillé en cámara! 😂💕',
+      footer: '¡No te preocupes, que no lo va a ver nadie! 😜'
     }
   },
   {
