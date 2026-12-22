@@ -589,6 +589,9 @@ export const CALENDAR_DAYS = [
     themeColor: 'from-pink-100 to-rose-200',
     content: {
       subtitle: 'El mejor regalo de este año eres tú',
+      imageUrl: './fotos/dia-24.jpg',
+      imageCaption: 'Tu mayor fan y tu mejor compañero de equipo 😂💖',
+      imagePosition: 'object-[50%_25%]',
       text: 'Hemos llegado al día 24. Espero que este calendario te haya sacado tantas sonrisas como a mí haciéndolo para ti.\n\nCompartir mi vida, mis metas, mis entrenos y mis días contigo es lo más bonito que me ha pasado. Eres fuerte, eres preciosa, eres dulce y eres la compañera con la que quiero cruzar todas las metas que nos propongamos.\n\nHoy no hay solo una dedicatoria: ¡tienes tu regalo esperándote en persona! Te amo con todo mi corazón.',
       quote: '"Para siempre tu mayor fan y tu mejor compañero de equipo." 🎀🥂✨'
     }
