@@ -564,16 +564,20 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 23,
-    type: 'coupon',
-    title: 'Vale por: Noche de Película Navideña y Palomitas 🎬🍿',
-    badge: 'Vale Canjeable #7',
-    icon: 'Tv',
+    type: 'mission',
+    title: 'Misión: Nuestra Nochebuena Adelantada 🎁✨',
+    badge: 'Noche Especial Juntos',
+    icon: 'Gift',
     themeColor: 'from-red-50 to-pink-100',
     content: {
-      subtitle: 'La víspera perfecta',
-      description: 'Tú eliges la película (incluso si es la comedia romántica navideña más cursi del catálogo). Palomitas, mantita y sofá garantizados.',
-      terms: '• No se vale quedarse dormido en los primeros 10 minutos\n• Abrazos obligatorios durante toda la peli',
-      buttonText: 'Elegir Película Navideña 🎀'
+      difficulty: 'Nivel Amor 100/100 💖',
+      objective: 'Como Navidad toca pasarla cada uno con su familia, esta noche es NUESTRA Nochebuena oficial: dormimos juntos, abrimos los regalos de Navidad y amanecemos abrazados el 24.',
+      checklist: [
+        'Reencuentro con un abrazo bien largo de esos que reinician todo 💕',
+        'Cenar rico juntos y disfrutar de la noche sin prisas 🍽️',
+        '¡Intercambio oficial de regalos de Navidad! 🎁✨',
+        'Dormir en cucharita para amanecer juntos mañana día 24 🧸🎄'
+      ]
     }
   },
   {
