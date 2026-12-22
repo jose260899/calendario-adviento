@@ -532,16 +532,34 @@ export const CALENDAR_DAYS = [
   },
   {
     day: 22,
-    type: 'clue',
-    title: 'Pista Secreta: ¡Estamos muy cerca de Navidad! 🎄🎀',
-    badge: 'Regalo Físico Oculto',
-    icon: 'Gift',
+    type: 'wheel',
+    title: '¡Tercera Ruleta Coquette! 🎡🎀',
+    badge: 'Ruleta Sorpresa #3',
+    icon: 'Sparkles',
     themeColor: 'from-rose-100 to-pink-200',
     content: {
-      riddle: 'Allí donde descansas tus pies al llegar a casa tras un entreno duro...',
-      hint: 'Cerca de tus zapatillas favoritas.',
-      reward: 'Unos calcetines súper suaves y calentitos para recuperar piernas en casa.',
-      footer: '¡Busca bien que el lazo rosa te dará la pista!'
+      subtitle: '¡Solo tienes 1 giro! Toca el botón y deja que la suerte decida tu premio de hoy ✨',
+      buttonText: '¡Girar la Ruleta! 🎡🎀',
+      prizes: [
+        {
+          emoji: '👁️',
+          shortLabel: 'Rímel',
+          label: 'Un rímel nuevo',
+          description: 'El rímel que tú elijas para lucir unas pestañazas increíbles. ¡Capricho beauty desbloqueado! 💄🎀'
+        },
+        {
+          emoji: '🧁',
+          shortLabel: 'Merienda',
+          label: 'Una merienda rica',
+          description: 'La merienda que más te apetezca hoy donde tú elijas. ¡Invito yo! ☕🥐'
+        },
+        {
+          emoji: '🧦',
+          shortLabel: 'Calcetines',
+          label: 'Unos calcetines runners',
+          description: 'Un par de calcetines chulos de running elegidos por ti para tus próximos entrenos. 🏃‍♀️✨'
+        }
+      ]
     }
   },
   {
